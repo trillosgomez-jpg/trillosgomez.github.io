@@ -1,0 +1,101 @@
+<svg width="1400" height="760" viewBox="0 0 1400 760" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="700" y1="0" x2="700" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D8E9FF"/>
+      <stop offset="1" stop-color="#F4F9FF"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="700" y1="590" x2="700" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D9A27B"/>
+      <stop offset="1" stop-color="#C78E65"/>
+    </linearGradient>
+    <linearGradient id="card" x1="1080" y1="250" x2="1080" y2="540" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAF7F1"/>
+      <stop offset="1" stop-color="#F8FFFB"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="770" y1="428" x2="770" y2="720" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#D7A3EE"/>
+      <stop offset="1" stop-color="#C48BE0"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1400" height="760" rx="34" fill="url(#bg)"/>
+  <rect y="610" width="1400" height="150" fill="url(#wood)"/>
+  <rect x="54" y="92" width="132" height="520" rx="8" fill="#8B694F"/>
+  <rect x="75" y="124" width="90" height="34" rx="4" fill="#5E7EA6"/>
+  <rect x="75" y="172" width="90" height="34" rx="4" fill="#738CB7"/>
+  <rect x="75" y="220" width="90" height="34" rx="4" fill="#4D6C9A"/>
+  <rect x="75" y="268" width="90" height="34" rx="4" fill="#9DBA84"/>
+  <rect x="75" y="316" width="90" height="34" rx="4" fill="#60759C"/>
+  <rect x="75" y="432" width="90" height="110" rx="6" fill="#6A5447"/>
+
+  <rect x="1030" y="102" width="245" height="166" rx="22" fill="#EDF6FF" stroke="#D1E6FA" stroke-width="10"/>
+  <path d="M1220 580C1220 551 1243 528 1272 528H1294V610H1220V580Z" fill="#B6E0CE"/>
+  <path d="M1261 610C1261 567 1296 532 1339 532H1352V610H1261Z" fill="#CDEBDD"/>
+
+  <circle cx="583" cy="154" r="105" fill="#CDE9F7"/>
+  <path d="M570 198C570 168 592 145 620 142C603 151 591 168 591 188C591 205 600 220 614 229C596 228 570 216 570 198Z" fill="#B8DCEB"/>
+  <circle cx="640" cy="116" r="9" fill="#FFFFFF"/>
+  <path d="M457 197C457 190 462 184 469 184C476 184 482 190 482 197C482 204 476 210 469 210C462 210 457 204 457 197Z" fill="#F6FFFF"/>
+  <path d="M493 228C493 222 498 217 504 217C510 217 515 222 515 228C515 234 510 239 504 239C498 239 493 234 493 228Z" fill="#FFBDD9"/>
+
+  <rect x="210" y="564" width="160" height="18" rx="9" fill="#EFE7E4"/>
+  <path d="M238 560H332L312 610H258L238 560Z" fill="#91A0BB"/>
+  <rect x="245" y="432" width="84" height="128" rx="18" fill="#99A6BE"/>
+  <rect x="142" y="544" width="58" height="50" rx="14" fill="#D7B194"/>
+  <path d="M149 542C149 510 174 484 206 484C206 526 183 547 149 542Z" fill="#5EAA89"/>
+  <path d="M165 522C165 489 191 463 224 463C224 506 199 528 165 522Z" fill="#76C29E"/>
+  <path d="M177 500C177 470 201 446 231 446C231 486 207 506 177 500Z" fill="#4D9572"/>
+
+  <rect x="835" y="206" width="495" height="326" rx="28" fill="url(#card)" stroke="#A4D2BB" stroke-width="4"/>
+  <rect x="835" y="206" width="495" height="78" rx="28" fill="#D7EEE2"/>
+  <path d="M835 256H1330" stroke="#B6DCCB" stroke-width="2"/>
+  <text x="870" y="257" fill="#26715A" font-size="32" font-family="Arial, sans-serif" font-weight="700">Ejemplo práctico</text>
+  <text x="872" y="334" fill="#50667B" font-size="26" font-family="Arial, sans-serif">En lugar de pedir “Explícame la</text>
+  <text x="872" y="370" fill="#50667B" font-size="26" font-family="Arial, sans-serif">inteligencia artificial”, puedes decir:</text>
+
+  <rect x="870" y="414" width="392" height="136" rx="22" fill="#E4F6ED" stroke="#8ED1B2" stroke-width="3"/>
+  <text x="896" y="470" fill="#1F7F69" font-size="24" font-family="Arial, sans-serif">“Actúa como docente universitario</text>
+  <text x="896" y="506" fill="#1F7F69" font-size="24" font-family="Arial, sans-serif">especialista en IA y explica los</text>
+  <text x="896" y="542" fill="#1F7F69" font-size="24" font-family="Arial, sans-serif">conceptos clave con ejemplos</text>
+  <text x="896" y="578" fill="#1F7F69" font-size="24" font-family="Arial, sans-serif">aplicados a la educación.”</text>
+  <circle cx="1258" cy="548" r="25" fill="#5FC29A"/>
+  <path d="M1246 549L1255 558L1271 538" stroke="white" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="220" y="224" width="362" height="200" rx="28" fill="#FFF9FF" stroke="#E4D7F4" stroke-width="3"/>
+  <circle cx="265" cy="268" r="17" fill="#FFD76A"/>
+  <path d="M265 248L269 261L283 261L272 269L276 282L265 274L254 282L258 269L247 261L261 261L265 248Z" fill="#9D6CEF"/>
+  <text x="312" y="280" fill="#8C4BD2" font-size="28" font-family="Arial, sans-serif" font-weight="700">Importante</text>
+  <text x="270" y="340" fill="#42516C" font-size="25" font-family="Arial, sans-serif">El rol orienta el tono, el lenguaje,</text>
+  <text x="270" y="376" fill="#42516C" font-size="25" font-family="Arial, sans-serif">el nivel de profundidad y el tipo</text>
+  <text x="270" y="412" fill="#42516C" font-size="25" font-family="Arial, sans-serif">de respuesta que obtendrás.</text>
+
+  <!-- Avatar -->
+  <ellipse cx="731" cy="306" rx="108" ry="122" fill="#4E2F38"/>
+  <path d="M670 273C678 212 718 190 765 190C824 190 859 228 862 290V441H646V301C646 286 653 278 670 273Z" fill="#4E2F38"/>
+  <path d="M698 423C691 381 691 344 700 303C710 259 736 230 779 226C818 223 850 248 860 300C869 348 867 387 857 425H698Z" fill="#FFD9C7"/>
+  <ellipse cx="741" cy="328" rx="17" ry="20" fill="#2C221F"/>
+  <ellipse cx="820" cy="328" rx="17" ry="20" fill="#2C221F"/>
+  <ellipse cx="741" cy="326" rx="8" ry="8" fill="#FFFFFF"/>
+  <ellipse cx="820" cy="326" rx="8" ry="8" fill="#FFFFFF"/>
+  <circle cx="741" cy="327" r="4" fill="#2C221F"/>
+  <circle cx="820" cy="327" r="4" fill="#2C221F"/>
+  <rect x="715" y="299" width="52" height="52" rx="26" stroke="#533C43" stroke-width="5"/>
+  <rect x="795" y="299" width="52" height="52" rx="26" stroke="#533C43" stroke-width="5"/>
+  <rect x="766" y="320" width="30" height="6" rx="3" fill="#533C43"/>
+  <path d="M784 344C784 357 775 367 762 367C749 367 739 357 739 344" stroke="#E99BAB" stroke-width="6" stroke-linecap="round"/>
+  <path d="M739 389C759 400 786 401 808 390" stroke="#D28D78" stroke-width="4" stroke-linecap="round"/>
+  <rect x="765" y="406" width="30" height="20" rx="10" fill="#F3C7B0"/>
+  <circle cx="694" cy="342" r="9" fill="#EEB28C"/>
+  <circle cx="866" cy="342" r="9" fill="#EEB28C"/>
+  <circle cx="699" cy="345" r="8" stroke="#F3B05C" stroke-width="4"/>
+  <circle cx="861" cy="345" r="8" stroke="#F3B05C" stroke-width="4"/>
+
+  <path d="M650 720C650 588 682 461 782 461C892 461 922 592 922 720H650Z" fill="url(#shirt)"/>
+  <path d="M722 720C720 614 730 500 783 500C836 500 848 611 848 720H722Z" fill="#FAFAFC"/>
+  <path d="M613 592C639 526 676 500 708 516C727 526 738 553 736 589C734 627 719 653 695 655C673 657 646 642 613 592Z" fill="#FFD9C7"/>
+  <path d="M901 570C928 534 951 528 968 541C983 552 986 574 978 598C971 619 957 629 940 624C923 619 911 601 901 570Z" fill="#FFD9C7"/>
+  <path d="M898 572C876 535 854 517 827 523C807 527 799 543 803 569C808 600 823 619 845 620C867 621 884 607 898 572Z" fill="#D6A0E8"/>
+  <path d="M613 592C603 564 603 543 615 531C626 520 644 522 661 537C681 554 689 575 684 594C677 620 649 621 613 592Z" fill="#D6A0E8"/>
+  <circle cx="958" cy="535" r="14" fill="#FFD9C7"/>
+  <rect x="954" y="473" width="12" height="68" rx="6" fill="#FFD9C7"/>
+</svg>
